@@ -2,7 +2,7 @@
 
 An interactive MATLAB app that estimates blood glucose levels from continuous glucose monitor (CGM) data using **polynomial** and **cubic spline** interpolation, with a color-coded glucose gauge and clinical alert levels.
 
-![App screenshot](screenshot.png)
+![App screenshot](cgm_image.png)
 
 > **Disclaimer:** This is not a real glucose monitor or medical device. It was built for academic purposes only and must not be used for diagnosis, treatment, or any health-related decisions.
 
@@ -25,12 +25,12 @@ Continuous glucose monitors take readings at discrete time points. Software has 
 
 ## How to Run
 
-1. Download `app1_glucose.mlapp` and `glucose.jpg` into the same folder.
+1. Download `app_cgm_rbc99.mlapp` and `glucose.jpg` into the same folder.
 2. Open MATLAB, navigate to that folder, and run:
    ```matlab
-   app1_glucose
+   app_cgm_rbc99
    ```
-   Or open `app1_glucose.mlapp` in App Designer and click **Run**.
+   Or open `app_cgm_rbc99.mlapp` in App Designer and click **Run**.
 
 Requires MATLAB with App Designer (R2020b or newer recommended).
 
